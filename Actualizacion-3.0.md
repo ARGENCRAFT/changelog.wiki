@@ -45,6 +45,7 @@ El propósito de la arena es farmear Elite Coins para poder avanzar de prestigio
 En el HUB hay una zona de pesca disponible que les dará materiales entre otros objetos.
 
 ## Nuevos items y recetas de fabricación
+Agregamos nuevos items y recetas de fabricación.
 
 ## Niveles
 Ahora tienen tres tipos de niveles, el de cuenta (rosa), el de dominio por completar misiones (naranja) y el nivel de clase (azul). 
