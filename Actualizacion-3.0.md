@@ -66,9 +66,10 @@ Ahora pueden conseguir del drop de Magnus su escudo, con un 1% de probabilidades
 Trabajamos muy duro para aumentar el grado de inmersión en el mundo de ARGENCRAFT, desde los NPC hasta las estaciones de clima están completamente renovados.
 Adicionalmente tendrán disponible la información de la temperatura del bioma donde están parados, y dependiendo de esta se verá mas o menos afectado nuestro estado de hambre, velocidad, etc. En temperaturas muy extremas tanto bajas como altas podemos incendiarnos y congelarnos. 
 
-## Guilds y Amigos
+## Guilds, Amigos y Party
 Con el comando /guilds podrán crear y/o gestionar su clan, deben poner un tag y nombre para la creación y pueden invitar hasta 10 miembros por guild.
 Ahora pueden agregar amigos con el comando /amigos, y tendrán disponible información del usuario como por ejemplo última fecha de conexión.
+Se elimino el viejo sistema de Party, al igual que se eliminaron las existentes. Ahora el nuevo sistema de party es mucho mas intuitivo y amigable.
 
 ## Invasión Zombie
 Por todo el mundo spawnearan zombies especiales, los cuales se moverán de forma distinta y tendrán una cantidad importante de daño y vida. Además de esto eventualmente pueden invadir la ciudad y es su deber proteger al rey de que no sea asesinado, cuando este evento ocurra los zombies que maten arrojaran objetos como pueden ser cristales de mejora, entre muchos más.
