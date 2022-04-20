@@ -1,6 +1,6 @@
 ## **ARGENCRAFT  ACTUALIZACIÓN 3.0**
 
-### **Clases **
+### Clases 
 Tendremos a disposición cinco clases elegibles las cuales varían en jugabilidad, atributos y habilidades. Mayor detalle ver el canal 🧬︱clases 
 * Mago
 * Asesino
@@ -8,7 +8,7 @@ Tendremos a disposición cinco clases elegibles las cuales varían en jugabilida
 * Guardián
 * Bestia
 
-### **Atributos**
+### Atributos
 * Fuerza
 * Destreza
 * Inteligencia
