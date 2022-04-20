@@ -80,3 +80,7 @@ Por todo el mundo spawnearan zombies especiales, los cuales se moverán de forma
 
 ## Taberna
 Con la llegada del nuevo hub remodelado también tienen disponible la taberna, es el lugar donde podrán entretenerse un rato luego de tanto farmeo. Aquí mismo pueden utilizar el Market para comprar/vender objetos, comprar insumos o para los más ludopatas utilizar las maquinas de juegos.
+
+
+## Ubicación de muerte
+Al morir recibiremos un mapa que nos guiará hacia las coordenadas de nuestra última muerte.
