@@ -59,10 +59,6 @@ Ahora siempre que ingresen y/o usen una entrada a Guardianes van a tener al mob 
 ## Nuevo Guardian
 Black Sam es nuestro último Guardian de Tier II, tienen disponible la fabricación de la entrada para ingresar a derrotarlo. 
 
-## Nuevas Misiones de Dominio
-Asesino de BlackSam
-Travesia de Piratas
-
 ## Magnus
 Ahora pueden conseguir del drop de Magnus su escudo, con un 1% de probabilidades de que les salga en el cofre.
 
@@ -84,3 +80,7 @@ Con la llegada del nuevo hub remodelado también tienen disponible la taberna, e
 
 ## Ubicación de muerte
 Al morir recibiremos un mapa que nos guiará hacia las coordenadas de nuestra última muerte.
+
+## Nuevas Misiones de Dominio
+Asesino de BlackSam
+Travesia de Piratas
