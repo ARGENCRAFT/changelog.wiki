@@ -9,20 +9,20 @@ Tendremos a disposición cinco clases elegibles las cuales varían en jugabilida
 * Bestia
 
 ### **Atributos**
-» Fuerza
-» Destreza
-» Inteligencia
+* Fuerza
+* Destreza
+* Inteligencia
 
 **Profesiones **
 Existen ocho profesiones en las cuales podremos progresar y/o subir de nivel en cada una de estas, además son muy importantes ya que nos otorgan experiencia para subir de nivel nuestra clase.
-» Pesca
-» Herrería
-» Minería
-» Fundición
-» Encantamiento
-» Alquimia
-» Agricultura
-» Tala
+* Pesca
+* Herrería
+* Minería
+* Fundición
+* Encantamiento
+* Alquimia
+* Agricultura
+* Tala
 
 **Estaciones**
 Tenemos cuatro estaciones, las cuales modificarán variantes dentro de todo el mundo. Para mayor detalle ver el canal 🍂︱estaciones 
