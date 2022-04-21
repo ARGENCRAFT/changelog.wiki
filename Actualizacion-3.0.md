@@ -82,5 +82,5 @@ Con la llegada del nuevo hub remodelado también tienen disponible la taberna, e
 Al morir recibiremos un mapa que nos guiará hacia las coordenadas de nuestra última muerte.
 
 ## Nuevas Misiones de Dominio
-Asesino de BlackSam
-Travesia de Piratas
+» Asesino de BlackSam
+» Travesia de Piratas
